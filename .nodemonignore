@@ -1,0 +1,7 @@
+# Evitar reinicios por cambios en datos y archivos temporales
+src/data/*
+data/*
+node_modules/*
+.git/*
+*.log
+.env

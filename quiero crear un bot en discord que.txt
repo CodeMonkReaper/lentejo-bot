@@ -1,0 +1,16 @@
+quiero crear un bot en discord que se llame lentejo bot
+debe enviar un mensaje diario con una canción y una foto de un animal con un mensaje que diga envía tu foto diaria. La canción debe ser sacada de una playlist en especifico de spotify
+debe Enviar preguntas del día motivadoras o sociales todos los días deben ser preguntas distintas.
+debe enviar al canal tdah “Tip TDAH del día” un Pequeños consejos random.
+debe enviar una actividad aleatoria con la api https://www.boredapi.com/api/activity
+debe enviar al canal autismo un dato curioso del autismo o de un autista famoso
+debe tener la de  función organiza tu dia en 3 pasos
+Estructura simple:
+
+Una tarea pequeña
+
+Una mediana
+
+Una recompensa
+
+https://discord.com/oauth2/authorize?client_id=1446939011972337867&permissions=2251799813826560&scope=bot
