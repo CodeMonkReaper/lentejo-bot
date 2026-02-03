@@ -1,0 +1,53 @@
+{
+    "CHANNEL_DIARIO":"1446940012833931396",
+    "SPOTIFY_PLAYLIST_ID" :"3GFyVfPGoDsKRMNodtUUgf",
+    "SPOTIFY_HOUR": "11",
+    "SPOTIFY_MINUTE":"37",
+    "BIENESTAR_MORNING":"09:00",
+    "BIENESTAR_AFTERNOON":"15:00",
+    "BIENESTAR_NIGHT":"21:00",
+    "TZ":"America/Santiago",
+  "supportRoleId": "1416619969092911114",
+  "CHANNEL_BIENESTAR": "1446940012833931396",
+  "CHANNEL_SPOTIFY": "1446940012833931396",
+  "bienestar": {
+    "messages": {
+      "morning": {
+        "title": "Buenos días, comunidad",
+        "description": "Empieza con suavidad — tu ritmo es válido.",
+        "extra": "Hoy es una nueva oportunidad para cuidarte.",
+        "emoji": "🌅",
+        "color": "#FFD166"
+      },
+      "afternoon": {
+        "title": "Buenas tardes",
+        "description": "Respira. Estás haciendo lo mejor que puedes.",
+        "extra": "Vas bien. Sigue a tu propio ritmo.",
+        "emoji": "🌞",
+        "color": "#06D6A0"
+      },
+      "night": {
+        "title": "Buenas noches",
+        "description": "Cierra el día con ternura hacia ti.",
+        "extra": "Gracias por llegar hasta aquí hoy.",
+        "emoji": "🌙",
+        "color": "#4D5BCE"
+      }
+    },
+    "microSteps": [
+      {
+        "title": "Respiración 4-4-4",
+        "desc": "Inhala 4s — mantén 4s — exhala 4s. Repite 3 veces."
+      },
+      {
+        "title": "Pausa de 60s",
+        "desc": "Ponte de pie, estira hombros y cuello."
+      },
+      {
+        "title": "Mini snack",
+        "desc": "Fruta, frutos secos o yogurt — algo pequeño y nutritivo."
+      }
+    ],
+    "resourcesUrl": "https://tu-enlace-de-recursos.example"
+  }
+}
